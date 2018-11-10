@@ -46,10 +46,10 @@ To test:
 
 This feature is implemented on the home page, in the "Viewed most by <user> Coffees" row.  
 
-    This feature is implemented using cookies.  It will run for current user or anonymous if not logged in.
-    The cookie is an associative array with the index being the product code.
-    Each time a product is viewed, the element with that key is incremented.
-    I sort the array descending, and the pull the top 5 keys.
+This feature is implemented using cookies.  It will run for current user or anonymous if not logged in.
+The cookie is an associative array with the index being the product code.
+Each time a product is viewed, the element with that key is incremented.
+I sort the array descending, and the pull the top 5 keys.
 
 To test:
 
