@@ -16,7 +16,7 @@ For testing, these are user accounts:
 
 ##  [Feature: Show product most visited by current customer](https://github.com/jonathannah/Roncabeanz/wiki/Feature:-Show-product-most-visited-by-current-customer)
 
-# [Feature: Track Most Visited Products by all Users](https://github.com/jonathannah/Roncabeanz/wiki/Feature:-Track-Most-Visited-Products-by-all-Users)
+## [Feature: Track Most Visited Products by all Users](https://github.com/jonathannah/Roncabeanz/wiki/Feature:-Track-Most-Visited-Products-by-all-Users)
 
-# [Feature: non-admin users can "purchase" products](https://github.com/jonathannah/Roncabeanz/wiki/Feature:-non-admin-users-can-%22purchase%22-products.)
+## [Feature: non-admin users can "purchase" products](https://github.com/jonathannah/Roncabeanz/wiki/Feature:-non-admin-users-can-%22purchase%22-products.)
   
