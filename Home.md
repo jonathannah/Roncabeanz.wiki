@@ -14,7 +14,7 @@ For testing, these are user accounts:
 
 ## [Feature: Show most recently viewed products](https://github.com/jonathannah/Roncabeanz/wiki/Feature:-Show-most-recently-viewed-products) 
 
-##  [Show product most visited by current customer](https://github.com/jonathannah/Roncabeanz/wiki/Feature:-Show-product-most-visited-by-current-customer)
+##  [Feature: Show product most visited by current customer](https://github.com/jonathannah/Roncabeanz/wiki/Feature:-Show-product-most-visited-by-current-customer)
 
 This feature is implemented on the home page, in the "Viewed most by \<user\>" row.  
 
