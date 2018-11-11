@@ -12,7 +12,7 @@ For testing, these are user accounts:
 |John Q	Public	| jqp@gmail.com	| password	 | Customer
 |Nick	Caffeine	 | ncaffeine@gmail.com	| freshroast	| Customer
 
-##[Feature: Show most recently viewed products](https://github.com/jonathannah/Roncabeanz/wiki/Feature:-Show-most-recently-viewed-products) 
+## [Feature: Show most recently viewed products](https://github.com/jonathannah/Roncabeanz/wiki/Feature:-Show-most-recently-viewed-products) 
 
 ##  [Show product most visited by current customer](https://github.com/jonathannah/Roncabeanz/wiki/Feature:-Show-product-most-visited-by-current-customer)
 
