@@ -26,7 +26,7 @@ To test:
 
 # Feature: Track Most Visited Products by User
 
-This feature is implemented on the home page, in the "Viewed most by <user> Coffees" row.  
+This feature is implemented on the home page, in the "Viewed most by \<user\>" row.  
 
 * This feature is implemented using cookies.  It will run for current user or anonymous if not logged in.
 * The cookie is an associative array with the index being the product code.
