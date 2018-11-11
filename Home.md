@@ -1,6 +1,6 @@
 Welcome to the Roncabeanz wiki!
 
-This is a project for Cool Prof.  Finn.  You can see the running project at [roncabeanz.com](www.roncabeanz.com).
+This is a project for [Cool Prof.  Finn](http://openloop.com/education/classes/sjsu_engr/engr_ent_swplatforms/fall2018/index.php).  You can see the running project at [roncabeanz.com](www.roncabeanz.com).
 
 For testing, these are a few of the user accounts:
 
