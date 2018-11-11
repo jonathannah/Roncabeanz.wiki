@@ -14,17 +14,3 @@ To test:
 1.     Refresh the page 5-6 times, to increment the view count.
 1.     Return to home page and note that the the coffee that was just accessed is moved to the front.
 
-# Feature: non-admin users can "purchase" products.  The feature will not work properly for administrator.
-
-1. Visit [Roncabeanz.com](roncabeanz.com)
-1. You must be logged in as a non-Adminstrator user.
-1. From the "Shop" page, click on any product.
-1. From the Product page, click "Add to cart". Note that the amount is currently ignored.  Will always be one.
-1. Add as many products to your cart as you wish.
-1. From any page, hover over the Shopping Cart Icon.
-1. Select "View" from the drop-down menu.
-1. From the shopping cart page, select the "Purchase" link just under the cart contents table.
-1. From any page, hover over the "Hello xxx" button on the top right of the page. 
-1. Click the "Order History" option from the drop-down menu.
-1. The "Orders" page will show all of the purchases for the user.
-1. Select an order, and the details will be shown.
