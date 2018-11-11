@@ -24,7 +24,7 @@ To test:
 1.     Return to home page and see that the "Recently Viewed" products have changed to reflect the last 5 products you have visited.
 1. The cookie is stored per-user, so if you log in as a different user, you will have a different set of products in the recently viewed area.
 
-# Feature: Track Most Visited Products by User
+##  Feature: Track Most Visited Products by User
 
 This feature is implemented on the home page, in the "Viewed most by \<user\>" row.  
 
