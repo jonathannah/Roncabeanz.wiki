@@ -23,4 +23,6 @@ For testing, these are a few of the user accounts:
 ## [Feature: Track Most Visited Products by all Users](https://github.com/jonathannah/Roncabeanz/wiki/Feature:-Track-Most-Visited-Products-by-all-Users)
 
 ## [Feature: non-admin users can "purchase" products](https://github.com/jonathannah/Roncabeanz/wiki/Feature:-non-admin-users-can-%22purchase%22-products.)
+
+## Feature: Combined list of users using Curl
   
