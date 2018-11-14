@@ -24,5 +24,5 @@ For testing, these are a few of the user accounts:
 
 ## [Feature: non-admin users can "purchase" products](https://github.com/jonathannah/Roncabeanz/wiki/Feature:-non-admin-users-can-%22purchase%22-products.)
 
-## Feature: Combined list of users using Curl
+## [Feature: Combined list of users using Curl](https://github.com/jonathannah/Roncabeanz/wiki/Feature:-Combined-list-of-users-using-Curl)
   
